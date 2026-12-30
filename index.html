@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joël N'ZIAN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Outfit,system-ui,sans-serif;background:#fff;color:#000;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+header{position:relative;height:360px;text-align:center;padding-top:80px}
+header>svg.wave{position:absolute;inset:0;width:100%;height:339px;z-index:-1}
+.photo{width:120px;height:120px;border-radius:50%;background:#fff;padding:7px;margin:0 auto;box-shadow:0 8px 30px rgba(0,0,0,.08)}
+.photo div{width:106px;height:106px;border-radius:50%;background:#55606a;color:#fff;font-size:34px;line-height:106px;overflow:hidden;position:relative}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+h1{margin-top:32px;font-size:24px;font-weight:500;color:#fff}
+.quick{position:absolute;top:298px;left:0;right:0;display:flex;justify-content:center;gap:10px}
+.quick a{width:62px;height:62px;border-radius:50%;background:#fff;color:#7ec09f;display:grid;place-items:center;box-shadow:0 8px 30px rgba(0,0,0,.07)}
+main{max-width:704px;margin:0 auto;padding:24px 16px}
+.box{border-radius:4px;box-shadow:0 4px 30px rgba(0,0,0,.05);padding:20px}
+.row{display:flex;align-items:center;gap:16px}
+.row+.row{margin-top:31px;position:relative}
+.row+.row::before{content:"";position:absolute;top:-16px;left:0;right:0;height:1px;background:#f2f2f2}
+.ic{flex:none;width:40px;height:40px;border-radius:50%;background:#f9f9f9;color:#767c83;display:grid;place-items:center}
+.row small{display:block;font-size:12px;line-height:16px;color:#767c83}
+.row span.v{display:block;font-size:16px;line-height:24px;overflow-wrap:anywhere}
+h2{font-weight:400;font-size:20px;color:#131d29;margin:20px 0 16px}
+.net{display:flex;align-items:center;gap:20px;height:64px;padding:0 10px;margin-bottom:14px;border-radius:4px;box-shadow:0 4px 30px rgba(0,0,0,.05);font-size:20px;color:#131d29}
+.net .arrow{margin-left:auto;color:#767c83;width:24px;height:24px}
+.save{display:flex;justify-content:center;align-items:center;gap:8px;height:48px;margin-top:6px;border-radius:4px;background:#7ec09f;color:#fff;font-size:18px}
+.line{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="tel" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="4"/><path d="m7 9 5 4 5-4"/></symbol>
+  <symbol id="web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3.500 9h17M3.500 15h17"/></symbol>
+  <symbol id="go" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+</svg>
+
+<header>
+  <svg class="wave" viewBox="0 0 1024 339" preserveAspectRatio="none" aria-hidden="true">
+    <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a9d9c"/><stop offset="1" stop-color="#7ec09f"/></linearGradient></defs>
+    <path fill="url(#g)" d="M0 0H1024V298H920C700 300 320 335 112 339H0Z"/>
+  </svg>
+  <div class="photo"><div>JN<img src="photo.jpg" alt="Joël N'ZIAN" onerror="this.remove()"></div></div>
+  <h1>Joël N'ZIAN</h1>
+  <nav class="quick">
+    <a href="tel:+22878980101" aria-label="Téléphone"><svg class="line" width="24" height="24"><use href="#tel"/></svg></a>
+    <a href="mailto:jnzian@laborex-healthcare.com" aria-label="Adresse e-mail"><svg class="line" width="24" height="24"><use href="#mail"/></svg></a>
+  </nav>
+</header>
+
+<main>
+  <section class="box">
+    <a class="row" href="tel:+22878980101">
+      <span class="ic"><svg class="line" width="20" height="20"><use href="#tel"/></svg></span>
+      <span><small>Téléphone</small><span class="v">78 98 01 01</span></span>
+    </a>
+    <a class="row" href="mailto:jnzian@laborex-healthcare.com">
+      <span class="ic"><svg class="line" width="20" height="20"><use href="#mail"/></svg></span>
+      <span><small>Adresse e-mail</small><span class="v">jnzian@laborex-healthcare.com</span></span>
+    </a>
+    <a class="row" href="https://www.laborex-togo.com/fr/" target="_blank" rel="noopener">
+      <span class="ic"><svg class="line" width="20" height="20"><use href="#web"/></svg></span>
+      <span><small>Site internet</small><span class="v">www.laborex-togo.com</span></span>
+    </a>
+  </section>
+
+  <h2>Retrouvez-moi sur</h2>
+  <a class="net" href="https://wa.me/22878980101" target="_blank" rel="noopener">
+    <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#25d366"/><path fill="none" stroke="#fff" stroke-width="2.500" stroke-linejoin="round" d="M11 33l1.800-6A12 12 0 1 1 17 31.200Z"/><path fill="#fff" d="M18 16.500l2-.3 2 4.500-1.500 2q2 3.500 5.500 5l1.500-1.800 4.300 2q0 3-3.300 3.600c-5 .5-12-6.500-11.800-11.500q.2-2.500 1.300-3.500"/></svg>
+    WhatsApp <svg class="arrow line"><use href="#go"/></svg>
+  </a>
+  <a class="net" href="https://www.linkedin.com/in/joelnzian/" target="_blank" rel="noopener">
+    <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#0a76b4"/><g fill="#fff"><circle cx="14.500" cy="14.500" r="2.600"/><path d="M12.300 19h4.400v13h-4.400zM20 19h4.200v2q1.500-2.400 4.800-2.400c4 0 5 2.600 5 6.200V32h-4.400v-6.500c0-1.700-.3-3.100-2.300-3.100s-2.900 1.400-2.900 3.200V32H20z"/></g></svg>
+    LinkedIn <svg class="arrow line"><use href="#go"/></svg>
+  </a>
+
+  <a class="save" href="contact.vcf" download="Joel-NZIAN.vcf">
+    <svg class="line" width="20" height="20" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M19 8v6m-3-3h6"/></svg>
+    Ajouter contact
+  </a>
+</main>
+</body>
+</html>
